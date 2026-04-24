@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "156494599838",
+    "project_id": "checkin-web-a5f2a",
+    "storage_bucket": "checkin-web-a5f2a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:156494599838:android:2857f536c642e1b568cd8f",
+        "android_client_info": {
+          "package_name": "com.example.checkin_web"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgF6uG4Bl0M0dxEo_l5saplgWopF9R0ZE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,51 @@
+name: checkin_web
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  path_provider: ^2.1.2
+  
+  # Firebase
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.1
+  
+  # Camera (for PPG)
+  camera: ^0.10.5+9
+  google_fonts: ^6.2.1
+  flutter_tts: ^4.0.2
+  flutter_local_notifications: ^17.2.2
+  timezone: ^0.9.4
+  intl: ^0.19.0
+  uuid: ^4.5.1
+  url_launcher: ^6.3.1
+  connectivity_plus: ^6.0.5
+  pdf: ^3.11.1
+  printing: ^5.13.2
+  share_plus: ^10.0.2
+  crypto: ^3.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  
